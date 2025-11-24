@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-payment-gateway/internal/domain/entities"
 )
 
 // WorkingMemoryManager manages working memory operations

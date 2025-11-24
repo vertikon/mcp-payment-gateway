@@ -4,10 +4,10 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/security/auth"
-	"github.com/vertikon/mcp-hulk/internal/security/encryption"
-	"github.com/vertikon/mcp-hulk/internal/security/rbac"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-payment-gateway/internal/security/auth"
+	"github.com/vertikon/mcp-payment-gateway/internal/security/encryption"
+	"github.com/vertikon/mcp-payment-gateway/internal/security/rbac"
+	"github.com/vertikon/mcp-payment-gateway/pkg/logger"
 	"go.uber.org/zap"
 )
 

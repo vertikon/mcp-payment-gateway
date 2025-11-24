@@ -8,7 +8,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/vertikon/mcp-hulk/tools/deployers"
+	"github.com/vertikon/mcp-payment-gateway/tools/deployers"
 )
 
 func main() {

@@ -9,12 +9,12 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/core/config"
-	"github.com/vertikon/mcp-hulk/internal/mcp/generators"
-	"github.com/vertikon/mcp-hulk/internal/mcp/protocol"
-	"github.com/vertikon/mcp-hulk/internal/mcp/registry"
-	"github.com/vertikon/mcp-hulk/internal/mcp/validators"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-payment-gateway/internal/core/config"
+	"github.com/vertikon/mcp-payment-gateway/internal/mcp/generators"
+	"github.com/vertikon/mcp-payment-gateway/internal/mcp/protocol"
+	"github.com/vertikon/mcp-payment-gateway/internal/mcp/registry"
+	"github.com/vertikon/mcp-payment-gateway/internal/mcp/validators"
+	"github.com/vertikon/mcp-payment-gateway/pkg/logger"
 	"go.uber.org/zap"
 )
 

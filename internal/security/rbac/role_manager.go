@@ -7,7 +7,7 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-payment-gateway/pkg/logger"
 	"go.uber.org/zap"
 )
 

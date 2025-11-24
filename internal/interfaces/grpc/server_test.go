@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	mcpv1 "github.com/vertikon/mcp-hulk/api/generated/go/mcp/v1"
-	"github.com/vertikon/mcp-hulk/internal/infrastructure/repositories"
-	"github.com/vertikon/mcp-hulk/internal/services"
+	mcpv1 "github.com/vertikon/mcp-payment-gateway/api/generated/go/mcp/v1"
+	"github.com/vertikon/mcp-payment-gateway/internal/infrastructure/repositories"
+	"github.com/vertikon/mcp-payment-gateway/internal/services"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/metadata"

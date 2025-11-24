@@ -2,8 +2,8 @@ package analytics
 
 import (
 	"github.com/spf13/cobra"
-	"github.com/vertikon/mcp-hulk/internal/services"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-payment-gateway/internal/services"
+	"github.com/vertikon/mcp-payment-gateway/pkg/logger"
 )
 
 var monitoringService *services.MonitoringAppService
